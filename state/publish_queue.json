@@ -1,0 +1,186 @@
+{
+  "business_date": "2026-11-29",
+  "timezone_name": "Europe/Moscow",
+  "items": [
+    {
+      "slot_time": "09:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1280115,
+        "title": "Путь воина-пацана",
+        "original_title": "Way of the Warrior Kid",
+        "tagline": null,
+        "lead_actors": [
+          "Крис Прэтт",
+          "Джуд Хилл"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-24",
+        "popularity": 87.519,
+        "overview": "Джейк — раненый «морской котик», который берёт шефство над стеснительным племянником Марком. Используя принципы военной подготовки, Джейк учит Марка, как стать мальчиком-воином в старших классах.",
+        "genres": [
+          "драма"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/lGR08nCKFPzaugkTmPI2CswgA3O.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1280115",
+        "vote_average": 7.647,
+        "runtime_minutes": 107,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "12:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 1877,
+        "title": "Финес и Ферб",
+        "original_title": "Phineas and Ferb",
+        "tagline": null,
+        "lead_actors": [
+          "Винсент Мартелла",
+          "Эшли Тисдейл"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2007-08-17",
+        "popularity": 742.1694,
+        "overview": "Мультфильм о двух сводных братьях на летних каникулах, живущих в пригороде. Каждый день они придумывают безумные планы и строят невероятные изобретения, из-за чего они часто конфликтуют со своей сестрой. Наряду с этим домашний любимец мальчиков утконос Пэрри, действующий как секретный агент, пытается все время остановить злейшего, но придурковатого ученого по имени Хайнц Дуфеншмирц.",
+        "genres": [
+          "мультфильм",
+          "комедия",
+          "семейный",
+          "НФ и Фэнтези"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/4lhRkyi8iczcebgK3fJJrtPqPIQ.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/1877",
+        "vote_average": 7.894,
+        "runtime_minutes": null,
+        "number_of_seasons": 6
+      }
+    },
+    {
+      "slot_time": "15:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1480665,
+        "title": "Квазимодо, душа Парижа",
+        "original_title": "The Hunchback, Soul of Paris",
+        "tagline": null,
+        "lead_actors": [
+          "Венсан Кассель",
+          "Карим Леклоу"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-27",
+        "popularity": 84.5643,
+        "overview": "1830 год, Париж. Пока городу грозит эпидемия холеры, а на улицах зреет восстание, Квазимодо разрывается между политической смутой и запретной любовью.",
+        "genres": [
+          "драма"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/s4eOje0wzuDs7rYA4zPv7PwUByc.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1480665",
+        "vote_average": 6.6,
+        "runtime_minutes": 106,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "17:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 87826,
+        "title": "Продажи с видом на закат",
+        "original_title": "Selling Sunset",
+        "tagline": null,
+        "lead_actors": [
+          "Бретт Оппенхеим",
+          "Джасон Оппенхеим"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2019-03-22",
+        "popularity": 18.066,
+        "overview": "Представители элитного агентства недвижимости «Оппенгейм груп» продают роскошные дома богатым жителям Лос-Анджелеса. Но где связи и деньги, там всегда драма.",
+        "genres": [
+          "Реалити-шоу"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/wUtoD67q4BnRUwikUbT6M38d5oj.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/87826",
+        "vote_average": 6.6,
+        "runtime_minutes": null,
+        "number_of_seasons": 10
+      }
+    },
+    {
+      "slot_time": "19:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 70160,
+        "title": "Голодные игры",
+        "original_title": "The Hunger Games",
+        "tagline": "«Весь мир смотрит»",
+        "lead_actors": [
+          "Дженнифер Лоуренс",
+          "Джош Хатчерсон"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2012-03-23",
+        "popularity": 78.8716,
+        "overview": "Будущее. Деспотичное государство ежегодно устраивает показательные игры на выживание, за которыми в прямом эфире следит весь мир. Жребий участвовать в Играх выпадает юной Китнисс и тайно влюбленному в нее Питу. Они знакомы с детства, но теперь должны стать врагами. Ведь по нерушимому закону Голодных игр победить может только один из 24 участников. Судьям не важно кто выиграет, главное — зрелище. И на этот раз зрелище будет незабываемым.",
+        "genres": [
+          "фантастика",
+          "приключения",
+          "боевик",
+          "триллер"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/7j6qQ5CVxHRpEbWQpAPxk5EjB3v.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/70160",
+        "vote_average": 7.228,
+        "runtime_minutes": 142,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "20:05",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 100575,
+        "title": "Беспощадный",
+        "original_title": "Tyler Perry's Ruthless",
+        "tagline": null,
+        "lead_actors": [
+          "Мелисса Л. Виллиамс",
+          "Матт Кедеñо"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2020-03-19",
+        "popularity": 16.6431,
+        "overview": "Спин-офф сериала Овальный кабинет. В центре сюжета история женщины по имени Рут, которая похищает свою маленькую дочь, чтобы присоединиться к темному и преступному религиозному культу.",
+        "genres": [
+          "драма"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/100575",
+        "vote_average": 8.429,
+        "runtime_minutes": null,
+        "number_of_seasons": 6
+      }
+    }
+  ]
+}
