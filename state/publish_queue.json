@@ -1,0 +1,186 @@
+{
+  "business_date": "2026-12-01",
+  "timezone_name": "Europe/Moscow",
+  "items": [
+    {
+      "slot_time": "09:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 771,
+        "title": "Один дома",
+        "original_title": "Home Alone",
+        "tagline": "Когда семья Кевина уезжает в отпуск, они забывают одну маленькую деталь: Кевина. Но не беспокойтесь... Он готовит. Он убирается. Он даёт пару пинков под зад",
+        "lead_actors": [
+          "Маколей Калкин",
+          "Джо Пеши"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "1990-11-16",
+        "popularity": 74.5101,
+        "overview": "Американское семейство отправляется из Чикаго в Европу, но в спешке сборов бестолковые родители забывают дома... одного из своих детей. Юное создание, однако, не теряется и демонстрирует чудеса изобретательности. И когда в дом залезают грабители, им приходится не раз пожалеть о встрече с милым крошкой.",
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/e6TQfEJbaFqueq1CIvqfpse4yNF.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/771",
+        "vote_average": 7.474,
+        "runtime_minutes": 103,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "12:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 107113,
+        "title": "Убийства в одном здании",
+        "original_title": "Only Murders in the Building",
+        "tagline": "«Они всегда близки к разгадке»",
+        "lead_actors": [
+          "Стив Мартин",
+          "Мартин Шорт"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2021-08-31",
+        "popularity": 60.0853,
+        "overview": "История о трёх жителях Нью-Йорка, которые разделяют общее увлечение - раскрытие преступлений, но при  этом они ограничивают свои любительские расследования только убийствами, произошедшими в их доме. И вот однажды они сами оказываются втянуты в одно из них.",
+        "genres": [
+          "комедия",
+          "детектив",
+          "криминал"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/3rYfn2on6qdgRLYCl3RldXMr0hK.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/107113",
+        "vote_average": 8.383,
+        "runtime_minutes": null,
+        "number_of_seasons": 6
+      }
+    },
+    {
+      "slot_time": "15:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1400336,
+        "title": "Знакомство с Факерами: Новая глава",
+        "original_title": "Focker In-Law",
+        "tagline": "В каждой семье есть свои традиции.",
+        "lead_actors": [
+          "Бен Стиллер",
+          "Роберт Де Ниро"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-25",
+        "popularity": 65.7171,
+        "overview": "Генри, сын Грега и Пэм Факеров, решает жениться на девушке с сильным характером, которая кажется полной противоположностью его семье. Знакомство возлюбленной с родителями и попытки найти общий язык оборачиваются настоящим испытанием.",
+        "genres": [
+          "комедия",
+          "мелодрама"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/mhBUlkfVm6tjs9zwVgWWUH0Faq0.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1400336",
+        "vote_average": 7.3,
+        "runtime_minutes": 105,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "17:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 100575,
+        "title": "Беспощадный",
+        "original_title": "Tyler Perry's Ruthless",
+        "tagline": null,
+        "lead_actors": [
+          "Мелисса Л. Виллиамс",
+          "Матт Кедеñо"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2020-03-19",
+        "popularity": 16.5706,
+        "overview": "Спин-офф сериала Овальный кабинет. В центре сюжета история женщины по имени Рут, которая похищает свою маленькую дочь, чтобы присоединиться к темному и преступному религиозному культу.",
+        "genres": [
+          "драма"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/100575",
+        "vote_average": 8.429,
+        "runtime_minutes": null,
+        "number_of_seasons": 6
+      }
+    },
+    {
+      "slot_time": "19:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 131631,
+        "title": "Голодные игры: Сойка-пересмешница. Часть 1",
+        "original_title": "The Hunger Games: Mockingjay - Part 1",
+        "tagline": "«Храбрость одного изменит мир»",
+        "lead_actors": [
+          "Дженнифер Лоуренс",
+          "Джош Хатчерсон"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2014-11-21",
+        "popularity": 60.4877,
+        "overview": "Таинственный Тринадцатый дистрикт выходит из тени, в которой скрывался долгие годы. Начинается война. Война за справедливость? Война за лучшее будущее? Возможно.  Китнисс в этой войне — символ сопротивления. И если она хочет не оказаться пешкой в чужой большой игре, если хочет, чтобы жизнь её любимого не принесли в жертву чужим интересам, ей придется стать сильной. Сильнее, чем на арене Голодных игр…",
+        "genres": [
+          "фантастика",
+          "приключения",
+          "триллер"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/kPbFeomPFnnktdwBgCBZ24NhkTj.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/131631",
+        "vote_average": 6.816,
+        "runtime_minutes": 122,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "20:05",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 87826,
+        "title": "Продажи с видом на закат",
+        "original_title": "Selling Sunset",
+        "tagline": null,
+        "lead_actors": [
+          "Бретт Оппенхеим",
+          "Джасон Оппенхеим"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2019-03-22",
+        "popularity": 13.6833,
+        "overview": "Представители элитного агентства недвижимости «Оппенгейм груп» продают роскошные дома богатым жителям Лос-Анджелеса. Но где связи и деньги, там всегда драма.",
+        "genres": [
+          "Реалити-шоу"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/wUtoD67q4BnRUwikUbT6M38d5oj.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/87826",
+        "vote_average": 6.6,
+        "runtime_minutes": null,
+        "number_of_seasons": 10
+      }
+    }
+  ]
+}
