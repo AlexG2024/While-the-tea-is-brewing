@@ -839,15 +839,6 @@
       "published_at": "2026-11-20T20:44:39.977380+00:00"
     },
     {
-      "key": "tmdb:movie:284052:movie_now_playing:2016-11-04",
-      "dedupe_key": "tmdb:movie:284052",
-      "media_type": "movie",
-      "tmdb_id": 284052,
-      "event_type": "movie_now_playing",
-      "event_date_us": "2016-11-04",
-      "published_at": "2026-08-09T09:52:16.633999+00:00"
-    },
-    {
       "key": "tmdb:movie:283995:movie_now_playing:2017-05-05",
       "dedupe_key": "tmdb:movie:283995",
       "media_type": "movie",
@@ -882,15 +873,6 @@
       "event_type": "movie_now_playing",
       "event_date_us": "2017-11-22",
       "published_at": "2026-11-07T07:46:51.261970+00:00"
-    },
-    {
-      "key": "tmdb:movie:284054:movie_now_playing:2018-02-16",
-      "dedupe_key": "tmdb:movie:284054",
-      "media_type": "movie",
-      "tmdb_id": 284054,
-      "event_type": "movie_now_playing",
-      "event_date_us": "2018-02-16",
-      "published_at": "2026-08-09T06:27:45.938392+00:00"
     },
     {
       "key": "tmdb:movie:299536:movie_now_playing:2018-04-27",
@@ -2135,15 +2117,6 @@
       "published_at": "2026-09-10T10:27:51.677710+00:00"
     },
     {
-      "key": "tmdb:movie:1185806:movie_now_playing:2026-08-14",
-      "dedupe_key": "tmdb:movie:1185806",
-      "media_type": "movie",
-      "tmdb_id": 1185806,
-      "event_type": "movie_now_playing",
-      "event_date_us": "2026-08-14",
-      "published_at": "2026-08-09T12:34:38.533169+00:00"
-    },
-    {
       "key": "tmdb:movie:1504358:movie_now_playing:2026-08-14",
       "dedupe_key": "tmdb:movie:1504358",
       "media_type": "movie",
@@ -3078,6 +3051,15 @@
       "event_type": "movie_now_playing",
       "event_date_us": "2026-12-02",
       "published_at": "2026-12-06T08:49:57.189904+00:00"
+    },
+    {
+      "key": "tmdb:movie:1137888:movie_now_playing:2026-12-02",
+      "dedupe_key": "tmdb:movie:1137888",
+      "media_type": "movie",
+      "tmdb_id": 1137888,
+      "event_type": "movie_now_playing",
+      "event_date_us": "2026-12-02",
+      "published_at": "2026-12-07T16:04:55.666537+00:00"
     }
   ]
 }
