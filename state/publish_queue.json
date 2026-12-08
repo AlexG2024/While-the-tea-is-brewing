@@ -1,0 +1,185 @@
+{
+  "business_date": "2026-12-08",
+  "timezone_name": "Europe/Moscow",
+  "items": [
+    {
+      "slot_time": "09:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1400336,
+        "title": "Знакомство с Факерами: Новая глава",
+        "original_title": "Focker In-Law",
+        "tagline": "В каждой семье есть свои традиции.",
+        "lead_actors": [
+          "Бен Стиллер",
+          "Роберт Де Ниро"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-25",
+        "popularity": 50.2092,
+        "overview": "Генри, сын Грега и Пэм Факеров, решает жениться на девушке с сильным характером, которая кажется полной противоположностью его семье. Знакомство возлюбленной с родителями и попытки найти общий язык оборачиваются настоящим испытанием.",
+        "genres": [
+          "комедия",
+          "мелодрама"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/mhBUlkfVm6tjs9zwVgWWUH0Faq0.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1400336",
+        "vote_average": 6.963,
+        "runtime_minutes": 105,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "12:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 76178,
+        "title": "Мой следующий гость в представлении не нуждается. Шоу Дэвида Леттермана",
+        "original_title": "My Next Guest Needs No Introduction with David Letterman",
+        "tagline": null,
+        "lead_actors": [
+          "Давид Леттерман"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2018-01-12",
+        "popularity": 12.4201,
+        "overview": "В своем новом ток-шоу Дэвид Леттерман остроумно беседует с выдающимися людьми нашего времени и вскрывает любопытные факты.",
+        "genres": [
+          "Ток-шоу",
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/2ll6qsiVPNQ2DKU2wTyTaZxQp6y.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/76178",
+        "vote_average": 7.044,
+        "runtime_minutes": null,
+        "number_of_seasons": 7
+      }
+    },
+    {
+      "slot_time": "15:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 772,
+        "title": "Один дома 2: Потерявшийся в Нью-Йорке",
+        "original_title": "Home Alone 2: Lost in New York",
+        "tagline": null,
+        "lead_actors": [
+          "Маколей Калкин",
+          "Джо Пеши"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "1992-11-19",
+        "popularity": 42.1863,
+        "overview": "Самый маленький герой Америки устраивает большой переполох в Нью Йорке! Кевин МакКалистер вернулся! Но теперь он один не дома, а в Нью Йорке и у него достаточно денег и кредитных карточек, чтобы превратить Большое Яблоко в собственную площадку для игр. Но, как всегда, Кевину не суждено быть долго одному, его старые приятели жулики Гарри и Марв сбежали из тюрьмы, куда они попали стараниями Кевина. И надо же им было попасть именно в тот город, где Кевин планировал поразвлечься. Новые западни и ловушки уже ждут горе бандитов.",
+        "genres": [
+          "комедия",
+          "семейный",
+          "приключения"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/tOpSeLYsZLL4h1N9tHcqRm1Y5t2.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/772",
+        "vote_average": 6.803,
+        "runtime_minutes": 119,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "17:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 272947,
+        "title": "Арт-детективы",
+        "original_title": "Art Detectives",
+        "tagline": null,
+        "lead_actors": [],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2025-06-09",
+        "popularity": 9.4722,
+        "overview": "Харизматичный следователь Мик Палмер и прямолинейная констебль Шазия Малик берутся за резонансные дела, в которых могут фигурировать как золото викингов и картины Вермеера, так и работы Бэнкси или коллекционный винил. Чаще всего такие преступления связаны с убийствами.\n\nА когда в жизни Мика вновь появляется его отец, один из самых известных арт-мошенников в Великобритании, его честность и принципиальность дают трещину.",
+        "genres": [
+          "криминал",
+          "драма"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/kKMbkJfbK2TdAvEcnydGoC9PqUj.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/272947",
+        "vote_average": 6.8,
+        "runtime_minutes": null,
+        "number_of_seasons": 2
+      }
+    },
+    {
+      "slot_time": "19:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 131631,
+        "title": "Голодные игры: Сойка-пересмешница. Часть 1",
+        "original_title": "The Hunger Games: Mockingjay - Part 1",
+        "tagline": "«Храбрость одного изменит мир»",
+        "lead_actors": [
+          "Дженнифер Лоуренс",
+          "Джош Хатчерсон"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2014-11-21",
+        "popularity": 40.6498,
+        "overview": "Таинственный Тринадцатый дистрикт выходит из тени, в которой скрывался долгие годы. Начинается война. Война за справедливость? Война за лучшее будущее? Возможно.  Китнисс в этой войне — символ сопротивления. И если она хочет не оказаться пешкой в чужой большой игре, если хочет, чтобы жизнь её любимого не принесли в жертву чужим интересам, ей придется стать сильной. Сильнее, чем на арене Голодных игр…",
+        "genres": [
+          "фантастика",
+          "приключения",
+          "триллер"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/kPbFeomPFnnktdwBgCBZ24NhkTj.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/131631",
+        "vote_average": 6.817,
+        "runtime_minutes": 122,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "20:05",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 256106,
+        "title": "Ферма",
+        "original_title": "Homestead: The Series",
+        "tagline": null,
+        "lead_actors": [
+          "Джилл Вагнер",
+          "Доун Оливери"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2024-12-22",
+        "popularity": 9.4563,
+        "overview": "Бывший военный присоединяется к лагерю выживальщиков, где среди хаоса расцветает любовь, вскрывается истина и объединяется община.",
+        "genres": [
+          "Боевик и Приключения",
+          "драма",
+          "НФ и Фэнтези"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/soj0I2jQW3G6IUDJ1fM2OzfZilR.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/256106",
+        "vote_average": 7.2,
+        "runtime_minutes": null,
+        "number_of_seasons": 2
+      }
+    }
+  ]
+}
