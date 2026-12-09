@@ -1,0 +1,186 @@
+{
+  "business_date": "2026-12-09",
+  "timezone_name": "Europe/Moscow",
+  "items": [
+    {
+      "slot_time": "09:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1481600,
+        "title": "Драконы над Кабулом: Вылет из ада",
+        "original_title": "Operation Kabul",
+        "tagline": null,
+        "lead_actors": [
+          "Джáсзберéни Гáбор",
+          "Мéсзáрос Бланка"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-03",
+        "popularity": 234.6561,
+        "overview": "2021 год. Вывод войск НАТО из Афганистана почти завершён. К Кабулу стремительно приближаются талибы. В охваченном хаосом городе в смертельной ловушке остаётся Эстер - врач-доброволец из Венгрии. Спецподразделение венгерской армии начинает рискованную спасательную операцию, вступая в ожесточённую гонку со временем. Пробиваясь сквозь охваченный паникой Кабул к осаждённому аэропорту, бойцы сталкиваются с сотнями человеческих трагедий: если нельзя спасти всех, можно попытаться помочь хотя бы немногим.",
+        "genres": [
+          "боевик",
+          "история",
+          "драма",
+          "военный"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/rHOTaT34vaxzN7TAzgSWHiqCA5p.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1481600",
+        "vote_average": 6.6,
+        "runtime_minutes": 97,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "12:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 100575,
+        "title": "Беспощадный",
+        "original_title": "Tyler Perry's Ruthless",
+        "tagline": null,
+        "lead_actors": [
+          "Мелисса Л. Виллиамс",
+          "Матт Кедеñо"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2020-03-19",
+        "popularity": 22.271,
+        "overview": "Спин-офф сериала Овальный кабинет. В центре сюжета история женщины по имени Рут, которая похищает свою маленькую дочь, чтобы присоединиться к темному и преступному религиозному культу.",
+        "genres": [
+          "драма"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/100575",
+        "vote_average": 8.429,
+        "runtime_minutes": null,
+        "number_of_seasons": 6
+      }
+    },
+    {
+      "slot_time": "15:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 772,
+        "title": "Один дома 2: Потерявшийся в Нью-Йорке",
+        "original_title": "Home Alone 2: Lost in New York",
+        "tagline": null,
+        "lead_actors": [
+          "Маколей Калкин",
+          "Джо Пеши"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "1992-11-19",
+        "popularity": 43.0803,
+        "overview": "Самый маленький герой Америки устраивает большой переполох в Нью Йорке! Кевин МакКалистер вернулся! Но теперь он один не дома, а в Нью Йорке и у него достаточно денег и кредитных карточек, чтобы превратить Большое Яблоко в собственную площадку для игр. Но, как всегда, Кевину не суждено быть долго одному, его старые приятели жулики Гарри и Марв сбежали из тюрьмы, куда они попали стараниями Кевина. И надо же им было попасть именно в тот город, где Кевин планировал поразвлечься. Новые западни и ловушки уже ждут горе бандитов.",
+        "genres": [
+          "комедия",
+          "семейный",
+          "приключения"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/tOpSeLYsZLL4h1N9tHcqRm1Y5t2.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/772",
+        "vote_average": 6.803,
+        "runtime_minutes": 119,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "17:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 249522,
+        "title": "Игры Биста",
+        "original_title": "Beast Games",
+        "tagline": "«5 Миллионов Причин Играть»",
+        "lead_actors": [
+          "Джимми Дональдсон",
+          "Чандлер Халлоу"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2024-12-19",
+        "popularity": 21.1606,
+        "overview": "Эпатажный MrBeast предлагает новую и беспрецедентную серию соревнований \"Игры Биста\". Умопомрачительное количество участников соревнуется в прохождении напряжённейших испытаний, борясь за шанс выиграть колоссальный денежный приз – 5 миллионов долларов.",
+        "genres": [
+          "Реалити-шоу"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/g1Yih7u84Z4NHvBtHUAeMqe5Z8x.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/249522",
+        "vote_average": 7.329,
+        "runtime_minutes": null,
+        "number_of_seasons": 3
+      }
+    },
+    {
+      "slot_time": "19:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 335984,
+        "title": "Бегущий по лезвию 2",
+        "original_title": "Blade Runner 2049",
+        "tagline": "«Ключ к будущему наконец-то найден»",
+        "lead_actors": [
+          "Райан Гослинг",
+          "Харрисон Форд"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2017-10-06",
+        "popularity": 41.4512,
+        "overview": "Содержимое тайной могилы вызывает интерес промышленного магната, а также офицера Кей из полиции Лос-Анджелеса, который отправляется на поиски пропавшей легенды.",
+        "genres": [
+          "фантастика",
+          "драма"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/fnIJeT9GZvscKm5PbmAvhTYDsLh.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/335984",
+        "vote_average": 7.616,
+        "runtime_minutes": 164,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "20:05",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 76178,
+        "title": "Мой следующий гость в представлении не нуждается. Шоу Дэвида Леттермана",
+        "original_title": "My Next Guest Needs No Introduction with David Letterman",
+        "tagline": null,
+        "lead_actors": [
+          "Давид Леттерман"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2018-01-12",
+        "popularity": 13.9371,
+        "overview": "В своем новом ток-шоу Дэвид Леттерман остроумно беседует с выдающимися людьми нашего времени и вскрывает любопытные факты.",
+        "genres": [
+          "Ток-шоу",
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/2ll6qsiVPNQ2DKU2wTyTaZxQp6y.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/76178",
+        "vote_average": 7.044,
+        "runtime_minutes": null,
+        "number_of_seasons": 7
+      }
+    }
+  ]
+}
