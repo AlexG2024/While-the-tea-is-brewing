@@ -1,0 +1,128 @@
+{
+  "business_date": "2026-12-17",
+  "timezone_name": "Europe/Moscow",
+  "items": [
+    {
+      "slot_time": "09:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1623160,
+        "title": "От чужого имени",
+        "original_title": "Proxies",
+        "tagline": null,
+        "lead_actors": [
+          "Едуард Фернáндез",
+          "Марио Касас"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-12-11",
+        "popularity": 180.9952,
+        "overview": "В канун Рождества в полицейский участок приходит мужчина с признанием в убийстве, но вскоре выясняется, что его признание связано с более масштабным и загадочным преступлением, а также с нераскрытым делом об убийстве.",
+        "genres": [
+          "детектив",
+          "триллер",
+          "криминал"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/lDijgw5qbXeNFC7uCuzTPmwSeNF.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1623160",
+        "vote_average": 7.9,
+        "runtime_minutes": 126,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "12:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 82596,
+        "title": "Эмили в Париже",
+        "original_title": "Emily in Paris",
+        "tagline": "«Прощай, Рим. Прощай, Париж»",
+        "lead_actors": [
+          "Лили Коллинз",
+          "Филиппин Леруа-Больё"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2020-10-02",
+        "popularity": 40.8127,
+        "overview": "Новые страсти. Новая мода. Новая Эмили? Получив должность мечты в Париже, амбициозная маркетолог из США расправляет крылья в работе, жизни и отношениях.",
+        "genres": [
+          "драма",
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/n76YSHq4BZNNebhKcjye7sWZRzf.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/82596",
+        "vote_average": 7.5,
+        "runtime_minutes": null,
+        "number_of_seasons": 6
+      }
+    },
+    {
+      "slot_time": "15:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1437511,
+        "title": "Как ограбить банк",
+        "original_title": "How to Rob a Bank",
+        "tagline": "«Кто кого грабит?»",
+        "lead_actors": [
+          "Николас Холт",
+          "Зои Кравиц"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-13",
+        "popularity": 76.1376,
+        "overview": "Райан и его команда грабителей банков становятся настоящими интернет-знаменитостями, снимая свои дерзкие ограбления и публикуя видеоролики в социальных сетях. Они не просто присваивают деньги, но и стремятся разоблачить несправедливость финансовой системы, делясь частью добычи с нуждающимися. Однако растущая популярность привлекает внимание опытного агента ФБР Джона Веста, который вместе с талантливой хакером Рейган Гарднер начинает расследование, пытаясь установить личности преступников и предугадать их следующие шаги. Пока преследователи постепенно приближаются к банде, Райан и его сообщники готовят самое масштабное ограбление в своей жизни, ставя на кон собственную свободу, отношения и всё, во что верят.",
+        "genres": [
+          "боевик",
+          "криминал",
+          "триллер"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/bROcFOiRQBKZ6JeVmg2q4nMTxkW.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1437511",
+        "vote_average": 6.733,
+        "runtime_minutes": 122,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "17:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1402181,
+        "title": "Сцена",
+        "original_title": "Scene",
+        "tagline": null,
+        "lead_actors": [
+          "Сурийа",
+          "നസ്രിയ നസീം"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-05",
+        "popularity": 63.8928,
+        "overview": "Необычный и бунтарский офицер полиции Инбарадж вынужден вернуться к старому незавершённому делу. Расследовать его приходится вместе с хаотичной и проблемной командой, что приводит к неожиданным поворотам, экшену и чёрному юмору.",
+        "genres": [
+          "комедия",
+          "триллер"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1402181",
+        "vote_average": 7.75,
+        "runtime_minutes": 149,
+        "number_of_seasons": null
+      }
+    }
+  ]
+}
