@@ -1,0 +1,184 @@
+{
+  "business_date": "2026-12-18",
+  "timezone_name": "Europe/Moscow",
+  "items": [
+    {
+      "slot_time": "09:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1286656,
+        "title": "Рокки — это я",
+        "original_title": "I Play Rocky",
+        "tagline": null,
+        "lead_actors": [
+          "Антони Ыпполито",
+          "Аннасофия Робб"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-20",
+        "popularity": 89.2159,
+        "overview": "Начинающий актер Сильвестр Сталлоне пишет сценарий про молодого боксера. Блестящую историю хочет купить крупная голливудская студия, но Сталлоне готов ее продать только при условии, что главную роль Рокки сыграет он сам. Студийные боссы не воспринимают всерьез амбиции выскочки, чье лицо частично перекошено, а речь полна дефектов. Отказавшись от предложенного гонорара, Сталлоне обрекает свою семью на годы трудностей, чтобы снять фильм своей мечты самостоятельно.",
+        "genres": [
+          "драма",
+          "история"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/2N6IdO7ZGWm8sjyCOxaP36kd4ov.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1286656",
+        "vote_average": 8.2,
+        "runtime_minutes": 128,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "12:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 249522,
+        "title": "Игры Биста",
+        "original_title": "Beast Games",
+        "tagline": "«5 Миллионов Причин Играть»",
+        "lead_actors": [
+          "Джимми Дональдсон",
+          "Чандлер Халлоу"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2024-12-19",
+        "popularity": 35.4009,
+        "overview": "Эпатажный MrBeast предлагает новую и беспрецедентную серию соревнований \"Игры Биста\". Умопомрачительное количество участников соревнуется в прохождении напряжённейших испытаний, борясь за шанс выиграть колоссальный денежный приз – 5 миллионов долларов.",
+        "genres": [
+          "Реалити-шоу"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/g1Yih7u84Z4NHvBtHUAeMqe5Z8x.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/249522",
+        "vote_average": 7.298,
+        "runtime_minutes": null,
+        "number_of_seasons": 3
+      }
+    },
+    {
+      "slot_time": "15:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1389765,
+        "title": "Бэтмен: Падение рыцаря. Часть вторая",
+        "original_title": "Batman: Knightfall Part 2: Knightquest",
+        "tagline": null,
+        "lead_actors": [
+          "Енсон Маунт",
+          "Майкл Мэндо"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-12-15",
+        "popularity": 65.3949,
+        "overview": "После разрушения Аркхема самые опасные злодеи Готэма оказываются на свободе. Бэтмену нужно остановить их, пока город не погрузился в хаос. Но погони и схватки даются ему всё тяжелее, а впереди ждёт встреча с Бэйном. На этот раз ставки особенно высоки.",
+        "genres": [
+          "мультфильм",
+          "боевик",
+          "приключения"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/wpiAdiotitflYh12u5rrB1pIHqd.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1389765",
+        "vote_average": 8.1,
+        "runtime_minutes": 76,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "17:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 296244,
+        "title": "Король Фриско",
+        "original_title": "Frisco King",
+        "tagline": null,
+        "lead_actors": [
+          "Сэмюэл Л. Джексон",
+          "Эйса Джерманн"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2026-12-18",
+        "popularity": 8.7451,
+        "overview": "Гангстер из Нового Орлеана Рассел Ли Вашингтон-младший приезжает во Фриско, штат Техас, где превращает мелкие аферы в крупный бизнес. В этом ему помогают амбициозный протеже, преданный водитель и постоянно растущая сеть эксцентричных партнёров.",
+        "genres": [
+          "криминал",
+          "драма",
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/296244",
+        "vote_average": 10.0,
+        "runtime_minutes": null,
+        "number_of_seasons": 1
+      }
+    },
+    {
+      "slot_time": "19:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1381273,
+        "title": "Бумажный тигр",
+        "original_title": "Paper Tiger",
+        "tagline": null,
+        "lead_actors": [
+          "Адам Драйвер",
+          "Майлз Теллер"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-25",
+        "popularity": 64.1359,
+        "overview": "Нью-Йорк, 1986 год. Бывший коп Гарри и его брат, инженер Айзек, изо всех сил стремятся преуспеть в жизни и в итоге случайно оказываются втянуты в рискованную схему. Пытаясь проложить себе путь через опасный мир коррупции и насилия, братья вскоре попадают в поле зрения жестокой русской мафии, из-за чего их крепкая связь начинает рушиться, а предательство становится не таким уж немыслимым.",
+        "genres": [
+          "криминал",
+          "драма",
+          "триллер"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/aPcKpUolnr296qpEqCZhHXqq7BB.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1381273",
+        "vote_average": 7.052,
+        "runtime_minutes": 115,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "20:05",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 256560,
+        "title": "Земля обетованная",
+        "original_title": "The Promised Land",
+        "tagline": null,
+        "lead_actors": [],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2024-07-01",
+        "popularity": 4.9905,
+        "overview": "По дороге из Египта в Землю обетованную Моисею и его семье приходится решать самую трудную задачу всего пути: управлять самим народом.",
+        "genres": [
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/jIlNISf8GhenOBudlQQwzQzTVxV.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/256560",
+        "vote_average": 7.4,
+        "runtime_minutes": null,
+        "number_of_seasons": 2
+      }
+    }
+  ]
+}
