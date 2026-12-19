@@ -1,0 +1,156 @@
+{
+  "business_date": "2026-12-19",
+  "timezone_name": "Europe/Moscow",
+  "items": [
+    {
+      "slot_time": "09:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1381273,
+        "title": "Бумажный тигр",
+        "original_title": "Paper Tiger",
+        "tagline": null,
+        "lead_actors": [
+          "Адам Драйвер",
+          "Майлз Теллер"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-25",
+        "popularity": 68.8701,
+        "overview": "Нью-Йорк, 1986 год. Бывший коп Гарри и его брат, инженер Айзек, изо всех сил стремятся преуспеть в жизни и в итоге случайно оказываются втянуты в рискованную схему. Пытаясь проложить себе путь через опасный мир коррупции и насилия, братья вскоре попадают в поле зрения жестокой русской мафии, из-за чего их крепкая связь начинает рушиться, а предательство становится не таким уж немыслимым.",
+        "genres": [
+          "криминал",
+          "драма",
+          "триллер"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/aPcKpUolnr296qpEqCZhHXqq7BB.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1381273",
+        "vote_average": 7.0,
+        "runtime_minutes": 115,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "12:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 296244,
+        "title": "Король Фриско",
+        "original_title": "Frisco King",
+        "tagline": null,
+        "lead_actors": [
+          "Сэмюэл Л. Джексон",
+          "Эйса Джерманн"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2026-12-18",
+        "popularity": 51.5328,
+        "overview": "Гангстер из Нового Орлеана Рассел Ли Вашингтон-младший приезжает во Фриско, штат Техас, где превращает мелкие аферы в крупный бизнес. В этом ему помогают амбициозный протеже, преданный водитель и постоянно растущая сеть эксцентричных партнёров.",
+        "genres": [
+          "криминал",
+          "драма",
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/296244",
+        "vote_average": 9.25,
+        "runtime_minutes": null,
+        "number_of_seasons": 1
+      }
+    },
+    {
+      "slot_time": "15:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 617126,
+        "title": "Фантастическая Четверка",
+        "original_title": "The Fantastic 4: First Steps",
+        "tagline": "«Добро пожаловать в семью»",
+        "lead_actors": [
+          "Педро Паскаль",
+          "Ванесса Кирби"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2025-07-25",
+        "popularity": 58.5831,
+        "overview": "Рид Ричардс, Бен Гримм, Сью Сторм и её брат Джонни должны защитить Землю от космического бога Галактуса и его приспешника — Серебряного Сёрфера. И если план Галактуса поглотить всю планету и всех её жителей кажется недостаточно ужасающим, ситуация внезапно становится личной.",
+        "genres": [
+          "фантастика",
+          "приключения",
+          "боевик"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/mFZ01wUqG8ROR9Y9xLreanLqis4.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/617126",
+        "vote_average": 6.916,
+        "runtime_minutes": 115,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "17:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 256560,
+        "title": "Земля обетованная",
+        "original_title": "The Promised Land",
+        "tagline": null,
+        "lead_actors": [],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2024-07-01",
+        "popularity": 4.9905,
+        "overview": "По дороге из Египта в Землю обетованную Моисею и его семье приходится решать самую трудную задачу всего пути: управлять самим народом.",
+        "genres": [
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/jIlNISf8GhenOBudlQQwzQzTVxV.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/256560",
+        "vote_average": 7.4,
+        "runtime_minutes": null,
+        "number_of_seasons": 2
+      }
+    },
+    {
+      "slot_time": "19:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1458099,
+        "title": "Единственный карманник в Нью-Йорке",
+        "original_title": "The Only Living Pickpocket in New York",
+        "tagline": null,
+        "lead_actors": [
+          "Джон Туртурро",
+          "Уилл Прайс"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-10-30",
+        "popularity": 54.8238,
+        "overview": "Нью-Йорк. Очередная кража опытного карманника Гарри идёт не по плану. Гарри становится целью криминального авторитета, и теперь ему необходимо вернуть одну из украденных вещей — USB-ключ для криптокошелька. Однако карманник уже сбыл ключ, и теперь он пускается в гонку со временем, чтобы спасти себя и жену, которая стала заложницей бандитов.",
+        "genres": [
+          "драма",
+          "триллер",
+          "криминал"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/9Jowe16rCjAi3KXWH2dvsx7E2aq.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1458099",
+        "vote_average": 7.16,
+        "runtime_minutes": 88,
+        "number_of_seasons": null
+      }
+    }
+  ]
+}
