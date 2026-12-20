@@ -2504,6 +2504,15 @@
       "published_at": "2026-11-28T12:24:57.021076+00:00"
     },
     {
+      "key": "tmdb:movie:1458099:movie_now_playing:2026-10-30",
+      "dedupe_key": "tmdb:movie:1458099",
+      "media_type": "movie",
+      "tmdb_id": 1458099,
+      "event_type": "movie_now_playing",
+      "event_date_us": "2026-10-30",
+      "published_at": "2026-12-20T18:51:10.944384+00:00"
+    },
+    {
       "key": "tmdb:movie:1813355:movie_now_playing:2026-10-31",
       "dedupe_key": "tmdb:movie:1813355",
       "media_type": "movie",
