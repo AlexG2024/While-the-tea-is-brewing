@@ -1784,15 +1784,6 @@
       "published_at": "2026-11-10T10:34:43.783820+00:00"
     },
     {
-      "key": "tmdb:movie:1418582:movie_now_playing:2026-08-19",
-      "dedupe_key": "tmdb:movie:1418582",
-      "media_type": "movie",
-      "tmdb_id": 1418582,
-      "event_type": "movie_now_playing",
-      "event_date_us": "2026-08-19",
-      "published_at": "2026-08-22T06:32:13.300542+00:00"
-    },
-    {
       "key": "tmdb:movie:1291595:movie_now_playing:2026-08-21",
       "dedupe_key": "tmdb:movie:1291595",
       "media_type": "movie",
@@ -2736,6 +2727,15 @@
       "event_type": "movie_now_playing",
       "event_date_us": "2026-12-02",
       "published_at": "2026-12-07T16:04:55.666537+00:00"
+    },
+    {
+      "key": "tmdb:movie:940009:movie_now_playing:2026-12-04",
+      "dedupe_key": "tmdb:movie:940009",
+      "media_type": "movie",
+      "tmdb_id": 940009,
+      "event_type": "movie_now_playing",
+      "event_date_us": "2026-12-04",
+      "published_at": "2026-12-20T08:23:11.285962+00:00"
     },
     {
       "key": "tmdb:movie:1623160:movie_now_playing:2026-12-11",
