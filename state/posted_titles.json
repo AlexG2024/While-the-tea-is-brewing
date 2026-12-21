@@ -65,6 +65,15 @@
       "published_at": "2026-10-15T15:47:26.927348+00:00"
     },
     {
+      "key": "tmdb:tv:22690:tv_on_the_air:1978-12-28",
+      "dedupe_key": "tmdb:tv:22690",
+      "media_type": "tv",
+      "tmdb_id": 22690,
+      "event_type": "tv_on_the_air",
+      "event_date_us": "1978-12-28",
+      "published_at": "2026-12-21T16:43:17.212047+00:00"
+    },
+    {
       "key": "tmdb:movie:348:movie_now_playing:1979-06-21",
       "dedupe_key": "tmdb:movie:348",
       "media_type": "movie",
@@ -1532,15 +1541,6 @@
       "published_at": "2026-08-30T19:29:20.704911+00:00"
     },
     {
-      "key": "tmdb:movie:1304313:movie_now_playing:2026-04-17",
-      "dedupe_key": "tmdb:movie:1304313",
-      "media_type": "movie",
-      "tmdb_id": 1304313,
-      "event_type": "movie_now_playing",
-      "event_date_us": "2026-04-17",
-      "published_at": "2026-08-23T12:55:25.961130+00:00"
-    },
-    {
       "key": "tmdb:tv:224263:tv_on_the_air:2026-04-23",
       "dedupe_key": "tmdb:tv:224263",
       "media_type": "tv",
@@ -1773,15 +1773,6 @@
       "event_type": "movie_now_playing",
       "event_date_us": "2026-08-14",
       "published_at": "2026-11-10T10:34:43.783820+00:00"
-    },
-    {
-      "key": "tmdb:movie:1291595:movie_now_playing:2026-08-21",
-      "dedupe_key": "tmdb:movie:1291595",
-      "media_type": "movie",
-      "tmdb_id": 1291595,
-      "event_type": "movie_now_playing",
-      "event_date_us": "2026-08-21",
-      "published_at": "2026-08-23T09:36:34.228772+00:00"
     },
     {
       "key": "tmdb:movie:1621552:movie_now_playing:2026-08-21",
