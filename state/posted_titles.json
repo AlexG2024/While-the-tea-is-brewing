@@ -119,15 +119,6 @@
       "published_at": "2026-10-21T06:31:30.194234+00:00"
     },
     {
-      "key": "tmdb:movie:53653:movie_now_playing:1987-11-13",
-      "dedupe_key": "tmdb:movie:53653",
-      "media_type": "movie",
-      "tmdb_id": 53653,
-      "event_type": "movie_now_playing",
-      "event_date_us": "1987-11-13",
-      "published_at": "2026-08-24T13:07:07.926902+00:00"
-    },
-    {
       "key": "tmdb:movie:562:movie_now_playing:1988-07-22",
       "dedupe_key": "tmdb:movie:562",
       "media_type": "movie",
@@ -477,6 +468,15 @@
       "event_type": "movie_now_playing",
       "event_date_us": "2009-02-06",
       "published_at": "2026-10-06T19:46:43.706939+00:00"
+    },
+    {
+      "key": "tmdb:tv:21665:tv_on_the_air:2009-07-01",
+      "dedupe_key": "tmdb:tv:21665",
+      "media_type": "tv",
+      "tmdb_id": 21665,
+      "event_type": "tv_on_the_air",
+      "event_date_us": "2009-07-01",
+      "published_at": "2026-12-22T17:55:30.474450+00:00"
     },
     {
       "key": "tmdb:tv:21755:tv_on_the_air:2009-07-19",
