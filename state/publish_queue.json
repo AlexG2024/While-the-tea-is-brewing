@@ -1,0 +1,128 @@
+{
+  "business_date": "2026-12-22",
+  "timezone_name": "Europe/Moscow",
+  "items": [
+    {
+      "slot_time": "09:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 687163,
+        "title": "Проект «Аве Мария»",
+        "original_title": "Project Hail Mary",
+        "tagline": "«Последняя надежда двух миров»",
+        "lead_actors": [
+          "Райан Гослинг",
+          "Сандра Хюллер"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-03-20",
+        "popularity": 72.6577,
+        "overview": "Астронавт Райленд Грейс просыпается на космическом корабле, не помня ни себя, ни свою миссию. Постепенно мужчина приходит к выводу, что он — единственный выживший из экипажа, отправленного в звёздную систему Тау Кита в поисках спасения от катастрофы на Земле. Райленду предстоит положиться на свои обширные научные знания, изобретательность и силу воли, но, возможно, ему не придётся искать в одиночку.",
+        "genres": [
+          "фантастика",
+          "приключения",
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/jucD9FzLjVsFfBiFcSdoLa6rPOl.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/687163",
+        "vote_average": 8.598,
+        "runtime_minutes": 156,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "12:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 21665,
+        "title": "Монстры внутри меня",
+        "original_title": "Monsters Inside Me",
+        "tagline": null,
+        "lead_actors": [
+          "Джустин Пеед",
+          "Дан Рискин"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2009-07-01",
+        "popularity": 6.3951,
+        "overview": "Причина многих таинственных недугов - скрытные существа, поселившиеся внутри ничего не подозревающего хозяина. Добро пожаловать в мир паразитов.",
+        "genres": [
+          "документальный"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/njyUjZvngl2MzAMN07WW5qlv4Jl.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/21665",
+        "vote_average": 8.038,
+        "runtime_minutes": null,
+        "number_of_seasons": 9
+      }
+    },
+    {
+      "slot_time": "15:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1260649,
+        "title": "Джуманджи: Великий побег",
+        "original_title": "Jumanji: Open World",
+        "tagline": "«Последняя игра»",
+        "lead_actors": [
+          "Дуэйн 'Скала' Джонсон",
+          "Кевин Харт"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-12-25",
+        "popularity": 55.4184,
+        "overview": "Персонажи и опасные обитатели виртуальных джунглей игры «Джуманджи» вырываются в реальный мир и оказываются среди обычных людей. Игрокам предстоит объединиться, чтобы остановить происходящее и спасти мир от последствий очередной игры.",
+        "genres": [
+          "приключения",
+          "комедия",
+          "фэнтези"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/5rghSS54W0MvCO3ix0PL1OGCftv.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1260649",
+        "vote_average": 8.667,
+        "runtime_minutes": 121,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "17:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 986056,
+        "title": "Громовержцы*",
+        "original_title": "Thunderbolts*",
+        "tagline": "«Будьте осторожны, выбирая компанию»",
+        "lead_actors": [
+          "Флоренс Пью",
+          "Себастиан Стэн"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2025-05-02",
+        "popularity": 46.2656,
+        "overview": "После тяжёлых испытаний группа людей с непростым прошлым оказывается втянута в опасную миссию по поручению правительства. Каждый из них привык действовать в одиночку и преследует собственные цели, поэтому доверие становится самым сложным испытанием. Выполняя задание, они постепенно раскрывают масштабный заговор, который угрожает гораздо большему, чем они ожидали. Чтобы выжить и остановить новую угрозу, бывшим врагам и антигероям придётся стать настоящей командой.",
+        "genres": [
+          "боевик",
+          "фантастика",
+          "приключения"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/aTmfXAF8tkFXU9udPPtfooX4GJr.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/986056",
+        "vote_average": 7.278,
+        "runtime_minutes": 127,
+        "number_of_seasons": null
+      }
+    }
+  ]
+}
