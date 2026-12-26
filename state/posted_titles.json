@@ -2763,6 +2763,15 @@
       "event_type": "tv_on_the_air",
       "event_date_us": "2026-12-25",
       "published_at": "2026-12-24T15:38:08.454051+00:00"
+    },
+    {
+      "key": "tmdb:movie:1421903:movie_now_playing:2026-12-25",
+      "dedupe_key": "tmdb:movie:1421903",
+      "media_type": "movie",
+      "tmdb_id": 1421903,
+      "event_type": "movie_now_playing",
+      "event_date_us": "2026-12-25",
+      "published_at": "2026-12-26T12:13:28.835790+00:00"
     }
   ]
 }
