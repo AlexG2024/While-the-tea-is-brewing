@@ -4,8 +4,8 @@
   "items": [
     {
       "slot_time": "09:15",
-      "published": false,
-      "published_at": null,
+      "published": true,
+      "published_at": "2026-12-27T13:51:43.825726+00:00",
       "item": {
         "source": "tmdb",
         "media_type": "movie",
