@@ -632,6 +632,15 @@
       "published_at": "2026-10-01T14:46:51.308218+00:00"
     },
     {
+      "key": "tmdb:tv:61865:tv_on_the_air:2014-01-11",
+      "dedupe_key": "tmdb:tv:61865",
+      "media_type": "tv",
+      "tmdb_id": 61865,
+      "event_type": "tv_on_the_air",
+      "event_date_us": "2014-01-11",
+      "published_at": "2026-12-28T20:41:45.102109+00:00"
+    },
+    {
       "key": "tmdb:tv:60694:tv_on_the_air:2014-04-27",
       "dedupe_key": "tmdb:tv:60694",
       "media_type": "tv",
@@ -1343,15 +1352,6 @@
       "published_at": "2026-10-21T12:15:21.656460+00:00"
     },
     {
-      "key": "tmdb:tv:247168:tv_on_the_air:2025-09-30",
-      "dedupe_key": "tmdb:tv:247168",
-      "media_type": "tv",
-      "tmdb_id": 247168,
-      "event_type": "tv_on_the_air",
-      "event_date_us": "2025-09-30",
-      "published_at": "2026-08-30T12:17:34.954869+00:00"
-    },
-    {
       "key": "tmdb:tv:299236:tv_on_the_air:2025-10-02",
       "dedupe_key": "tmdb:tv:299236",
       "media_type": "tv",
@@ -1532,15 +1532,6 @@
       "published_at": "2026-12-22T11:01:25.373432+00:00"
     },
     {
-      "key": "tmdb:movie:1325734:movie_now_playing:2026-04-03",
-      "dedupe_key": "tmdb:movie:1325734",
-      "media_type": "movie",
-      "tmdb_id": 1325734,
-      "event_type": "movie_now_playing",
-      "event_date_us": "2026-04-03",
-      "published_at": "2026-08-30T19:29:20.704911+00:00"
-    },
-    {
       "key": "tmdb:tv:224263:tv_on_the_air:2026-04-23",
       "dedupe_key": "tmdb:tv:224263",
       "media_type": "tv",
@@ -1701,15 +1692,6 @@
       "event_type": "tv_on_the_air",
       "event_date_us": "2026-07-26",
       "published_at": "2026-09-15T12:06:18.146648+00:00"
-    },
-    {
-      "key": "tmdb:movie:1514682:movie_now_playing:2026-07-29",
-      "dedupe_key": "tmdb:movie:1514682",
-      "media_type": "movie",
-      "tmdb_id": 1514682,
-      "event_type": "movie_now_playing",
-      "event_date_us": "2026-07-29",
-      "published_at": "2026-08-30T16:46:19.647776+00:00"
     },
     {
       "key": "tmdb:movie:969681:movie_now_playing:2026-07-31",
