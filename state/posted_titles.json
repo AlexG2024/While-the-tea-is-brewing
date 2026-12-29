@@ -2745,6 +2745,15 @@
       "event_type": "movie_now_playing",
       "event_date_us": "2026-12-25",
       "published_at": "2026-12-26T12:13:28.835790+00:00"
+    },
+    {
+      "key": "tmdb:movie:1579433:movie_now_playing:2026-12-25",
+      "dedupe_key": "tmdb:movie:1579433",
+      "media_type": "movie",
+      "tmdb_id": 1579433,
+      "event_type": "movie_now_playing",
+      "event_date_us": "2026-12-25",
+      "published_at": "2026-12-29T11:05:07.222635+00:00"
     }
   ]
 }
