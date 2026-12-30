@@ -1,0 +1,188 @@
+{
+  "business_date": "2026-12-30",
+  "timezone_name": "Europe/Moscow",
+  "items": [
+    {
+      "slot_time": "09:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1559982,
+        "title": "Не жалей сахара",
+        "original_title": "Give Me Some Sugah",
+        "tagline": null,
+        "lead_actors": [
+          "Тараджи Хенсон",
+          "Джоей Бада$$"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-12-16",
+        "popularity": 49.2081,
+        "overview": "Ленор Линдси работает бухгалтером, но её настоящая страсть - приготовление домашней выпечки. Женщина мечтает открыть собственную пекарню в Чикаго, хотя муж Роберт не поддерживает её затею, а получение кредита становится серьёзной проблемой. Несмотря на трудности, Ленор решается осуществить давнюю мечту. Особой популярностью среди посетителей заведения пользуется её необычное печенье с картофельными чипсами. Одним из покупателей становится Вамарр Хантер. Общение с этим мужчиной помогает Ленор вернуться к событиям далёкого прошлого, о связи с которым он сам долгое время даже не подозревал.",
+        "genres": [
+          "драма"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1559982",
+        "vote_average": 7.656,
+        "runtime_minutes": 99,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "12:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 79744,
+        "title": "Новичок",
+        "original_title": "The Rookie",
+        "tagline": "«Всегда на посту»",
+        "lead_actors": [
+          "Нейтан Филлион",
+          "Мелисса О'Нил"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2018-10-16",
+        "popularity": 251.7967,
+        "overview": "Начинать с чистого листа всегда нелегко, особенно для уроженца маленького городка Джона Нолана, который после инцидента, перевернувшего его жизнь, решил воплотить в жизнь давнюю мечту и присоединиться к полиции Лос-Анджелеса. Возрастного новичка встречают с понятным скептицизмом, однако жизненный опыт, упорство и чувство юмора дают Джону преимущество.",
+        "genres": [
+          "криминал",
+          "драма",
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/jfxInWjSixQeeyT7oiBvdXjd7HM.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/79744",
+        "vote_average": 8.53,
+        "runtime_minutes": null,
+        "number_of_seasons": 9
+      }
+    },
+    {
+      "slot_time": "15:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 496243,
+        "title": "Паразиты",
+        "original_title": "Parasite",
+        "tagline": "«Найди злоумышленника»",
+        "lead_actors": [
+          "Сон Кан Хо",
+          "Ли Сон Гюн"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2019-11-01",
+        "popularity": 49.1931,
+        "overview": "Обычное корейское семейство Кимов жизнь не балует. Приходится жить в сыром грязном полуподвале, воровать интернет у соседей и перебиваться случайными подработками. Однажды друг сына семейства, уезжая на стажировку за границу, предлагает тому заменить его и поработать репетитором у старшеклассницы в богатой семье Пак. Подделав диплом о высшем образовании, парень отправляется в шикарный дизайнерский особняк и производит на хозяйку дома хорошее впечатление. Тут же ему в голову приходит необычный план по трудоустройству сестры.",
+        "genres": [
+          "комедия",
+          "триллер",
+          "драма"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/9xL2PwIOerz8jld06J9cxwuJfoD.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/496243",
+        "vote_average": 8.489,
+        "runtime_minutes": 131,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "17:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 208569,
+        "title": "Уилл Трент",
+        "original_title": "Will Trent",
+        "tagline": "Правда вышла из-под контроля.",
+        "lead_actors": [
+          "Рамон Родригес"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2023-01-03",
+        "popularity": 70.5153,
+        "overview": "Специальный агент Уилл Трент в детстве был брошен своими родителями и рос в приёмной семье. Благодаря этой травме он умеет замечать в некоторых преступлениях то, чего не видят другие полицейские. Выехав на очередное дело, он понимает, что в доме было совершено не только убийство, но и похищен ребёнок.",
+        "genres": [
+          "криминал",
+          "драма",
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/cTUJrzt7p1qhromwDujf0i8AHMs.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/208569",
+        "vote_average": 7.264,
+        "runtime_minutes": null,
+        "number_of_seasons": 5
+      }
+    },
+    {
+      "slot_time": "19:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 936075,
+        "title": "Майкл",
+        "original_title": "Michael",
+        "tagline": "«Узнайте историю короля»",
+        "lead_actors": [
+          "Джаафар Джексон",
+          "Колман Доминго"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-04-24",
+        "popularity": 48.9472,
+        "overview": "Майкл Джексон – один из самых успешных артистов всех времён, а его песни изменили мир навсегда. Но до того, как стать королем поп-музыки, собирающим стадионы поклонников, он был просто... Майклом. И легендарнее его музыки лишь его жизнь – полная взлётов и падений на пути к головокружительной славе.",
+        "genres": [
+          "музыка",
+          "драма"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/AsPFMI3PhgCsraMq7RmMJwFQh2b.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/936075",
+        "vote_average": 8.5,
+        "runtime_minutes": 128,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "20:05",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 226637,
+        "title": "Большой потенциал",
+        "original_title": "High Potential",
+        "tagline": "«Новое лицо расследования»",
+        "lead_actors": [
+          "Кейтлин Олсон",
+          "Дэниэл Санжата"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2024-09-17",
+        "popularity": 52.0628,
+        "overview": "История о Морган, матери-одиночке с тремя детьми, которая благодаря своему исключительному уму помогает раскрыть преступление, перераспределяя улики во время своей работы уборщицей в полицейском участке.",
+        "genres": [
+          "драма",
+          "криминал",
+          "детектив"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/fbs5EbOMshstIJ7a6fbfEI7nTeh.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/226637",
+        "vote_average": 8.23,
+        "runtime_minutes": null,
+        "number_of_seasons": 3
+      }
+    }
+  ]
+}
