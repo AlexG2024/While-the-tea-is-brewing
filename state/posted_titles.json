@@ -1451,15 +1451,6 @@
       "published_at": "2026-09-03T20:51:11.487442+00:00"
     },
     {
-      "key": "tmdb:movie:1297842:movie_now_playing:2026-02-13",
-      "dedupe_key": "tmdb:movie:1297842",
-      "media_type": "movie",
-      "tmdb_id": 1297842,
-      "event_type": "movie_now_playing",
-      "event_date_us": "2026-02-13",
-      "published_at": "2026-09-02T11:12:03.677338+00:00"
-    },
-    {
       "key": "tmdb:tv:289560:tv_on_the_air:2026-02-23",
       "dedupe_key": "tmdb:tv:289560",
       "media_type": "tv",
@@ -1521,15 +1512,6 @@
       "event_type": "tv_on_the_air",
       "event_date_us": "2026-04-23",
       "published_at": "2026-09-12T12:23:01.908152+00:00"
-    },
-    {
-      "key": "tmdb:movie:1007757:movie_now_playing:2026-05-01",
-      "dedupe_key": "tmdb:movie:1007757",
-      "media_type": "movie",
-      "tmdb_id": 1007757,
-      "event_type": "movie_now_playing",
-      "event_date_us": "2026-05-01",
-      "published_at": "2026-09-02T15:06:13.248988+00:00"
     },
     {
       "key": "tmdb:tv:262388:tv_on_the_air:2026-05-07",
@@ -2520,6 +2502,15 @@
       "event_type": "movie_now_playing",
       "event_date_us": "2026-11-18",
       "published_at": "2026-11-21T08:51:06.248550+00:00"
+    },
+    {
+      "key": "tmdb:movie:1480276:movie_now_playing:2026-11-19",
+      "dedupe_key": "tmdb:movie:1480276",
+      "media_type": "movie",
+      "tmdb_id": 1480276,
+      "event_type": "movie_now_playing",
+      "event_date_us": "2026-11-19",
+      "published_at": "2026-12-31T15:35:08.184284+00:00"
     },
     {
       "key": "tmdb:movie:1300968:movie_now_playing:2026-11-20",
