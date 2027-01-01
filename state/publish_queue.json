@@ -35,8 +35,8 @@
     },
     {
       "slot_time": "12:20",
-      "published": false,
-      "published_at": null,
+      "published": true,
+      "published_at": "2027-01-01T17:42:27.845914+00:00",
       "item": {
         "source": "tmdb",
         "media_type": "tv",
