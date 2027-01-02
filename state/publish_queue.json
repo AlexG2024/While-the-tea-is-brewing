@@ -1,0 +1,188 @@
+{
+  "business_date": "2027-01-02",
+  "timezone_name": "Europe/Moscow",
+  "items": [
+    {
+      "slot_time": "09:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1322273,
+        "title": "Звезда на небе",
+        "original_title": "Aakasamlo Oka Tara",
+        "tagline": null,
+        "lead_actors": [
+          "Дулкар Салман",
+          "Сатвика Вееравалли"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-11-20",
+        "popularity": 92.6929,
+        "overview": "Девочка из отдалённой деревни мечтает стать астронавтом и намерена добиться своего вопреки всем трудностям и сомнениям окружающих.",
+        "genres": [
+          "драма",
+          "мелодрама"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1322273",
+        "vote_average": 8.2,
+        "runtime_minutes": 159,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "12:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 208569,
+        "title": "Уилл Трент",
+        "original_title": "Will Trent",
+        "tagline": "Правда вышла из-под контроля.",
+        "lead_actors": [
+          "Рамон Родригес"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2023-01-03",
+        "popularity": 76.6094,
+        "overview": "Специальный агент Уилл Трент в детстве был брошен своими родителями и рос в приёмной семье. Благодаря этой травме он умеет замечать в некоторых преступлениях то, чего не видят другие полицейские. Выехав на очередное дело, он понимает, что в доме было совершено не только убийство, но и похищен ребёнок.",
+        "genres": [
+          "криминал",
+          "драма",
+          "комедия"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/cTUJrzt7p1qhromwDujf0i8AHMs.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/208569",
+        "vote_average": 7.256,
+        "runtime_minutes": null,
+        "number_of_seasons": 5
+      }
+    },
+    {
+      "slot_time": "15:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 272,
+        "title": "Бэтмен: Начало",
+        "original_title": "Batman Begins",
+        "tagline": "«Легенда начинается...»",
+        "lead_actors": [
+          "Кристиан Бейл",
+          "Майкл Кейн"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2005-06-15",
+        "popularity": 67.348,
+        "overview": "В детстве юный наследник огромного состояния Брюс Уэйн оказался свидетелем убийства своих родителей, и тогда он решил бороться с преступностью. Спустя годы он отправляется в путешествие по миру, чтобы найти способ восстановить справедливость. Обучение у мудрого наставника боевым искусствам дает ему силу и смелость. Вернувшись в родной город, Уэйн становится Бэтменом и ведет борьбу со злом.",
+        "genres": [
+          "драма",
+          "криминал",
+          "боевик"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/wiCotiyukYXWwlL1ZcjyxxhTthi.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/272",
+        "vote_average": 7.735,
+        "runtime_minutes": 140,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "17:20",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 226637,
+        "title": "Большой потенциал",
+        "original_title": "High Potential",
+        "tagline": "«Новое лицо расследования»",
+        "lead_actors": [
+          "Кейтлин Олсон",
+          "Дэниэл Санжата"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2024-09-17",
+        "popularity": 64.5727,
+        "overview": "История о Морган, матери-одиночке с тремя детьми, которая благодаря своему исключительному уму помогает раскрыть преступление, перераспределяя улики во время своей работы уборщицей в полицейском участке.",
+        "genres": [
+          "драма",
+          "криминал",
+          "детектив"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/fbs5EbOMshstIJ7a6fbfEI7nTeh.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/226637",
+        "vote_average": 8.225,
+        "runtime_minutes": null,
+        "number_of_seasons": 3
+      }
+    },
+    {
+      "slot_time": "19:15",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "movie",
+        "tmdb_id": 1101383,
+        "title": "Конец Оук-стрит",
+        "original_title": "The End of Oak Street",
+        "tagline": "«Динозавры поселились здесь»",
+        "lead_actors": [
+          "Энн Хэтэуэй",
+          "Юэн Макгрегор"
+        ],
+        "event_type": "movie_now_playing",
+        "event_date_us": "2026-08-14",
+        "popularity": 59.9824,
+        "overview": "Июль 1982-го года. Семейство Платт живёт в пригороде. Однажды в их тихом районе начинают происходить странные явления: по ночам что-то гремит и вспыхивает, во дворе у соседки вырастает причудливое растение, во дворе у соседа — огромная куча экскрементов. Потом случается блэкаут, и, проснувшись поутру, Платты обнаруживают, что их квартал каким-то образом перенёсся на сотни миллионов лет назад, и по улицам теперь бродят голодные динозавры.",
+        "genres": [
+          "фантастика",
+          "детектив",
+          "триллер"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/f1tZ7f7JNwLB7OVyxF5qqFFlI7M.jpg",
+        "tmdb_url": "https://www.themoviedb.org/movie/1101383",
+        "vote_average": 6.891,
+        "runtime_minutes": 99,
+        "number_of_seasons": null
+      }
+    },
+    {
+      "slot_time": "20:05",
+      "published": false,
+      "published_at": null,
+      "item": {
+        "source": "tmdb",
+        "media_type": "tv",
+        "tmdb_id": 8514,
+        "title": "Королевские гонки РуПола",
+        "original_title": "RuPaul's Drag Race",
+        "tagline": null,
+        "lead_actors": [
+          "РуПол",
+          "Мишель Визаж"
+        ],
+        "event_type": "tv_on_the_air",
+        "event_date_us": "2009-02-02",
+        "popularity": 50.2398,
+        "overview": "Это реалити-шоу было придумано известным травести-артистом РуПолом, как своего рода аналог «Топ-модели по-американски». Только участницами этого конкурса стали драг-королевы (травести-артисты), которые должны демонстрировать не только свои подиумные таланты, но и множество других способностей: комедийные, песенные, дизайнерские и т. д.",
+        "genres": [
+          "Реалити-шоу"
+        ],
+        "poster_url": "https://image.tmdb.org/t/p/w780/qCfylkzWUdIaXPd5Np57Tkd5QKz.jpg",
+        "tmdb_url": "https://www.themoviedb.org/tv/8514",
+        "vote_average": 7.4,
+        "runtime_minutes": null,
+        "number_of_seasons": 19
+      }
+    }
+  ]
+}
